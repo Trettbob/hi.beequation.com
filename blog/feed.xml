@@ -5,7 +5,47 @@
     <link>https://hi.beequation.com/blog/</link>
     <description>Beequation की ख़बरें, गणित के आइडिया और नई गाइड।</description>
     <language>hi</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://hi.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>काम जल्दी पूरा हो जाए तो दें ये गणित पहेलियाँ</title>
+      <link>https://hi.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description>कक्षा 1 से 5 के लिए छह छापने योग्य गणित पहेली कार्ड। जोड़ और गुणा के अलग स्तर, मदद के संकेत, आगे के सवाल और अलग उत्तर।</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://hi.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>7 का पहाड़ा: समझकर सीखें, पहेलियों से अभ्यास करें</title>
+      <link>https://hi.beequation.com/learn/seven-times-table.html?utm_source=rss</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>बराबर समूहों और 5 + 2 की मदद से 7 का पहाड़ा समझाएँ। सही संख्या-नाम, बीच से पूछे सवाल, छोटी पहेलियाँ और अलग उत्तर सहित घर पर अभ्यास।</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://hi.beequation.com/learn/seven-times-table.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>10 और 20 बनाने वाली जोड़ियाँ: पहेली कार्ड और उत्तर</title>
+      <link>https://hi.beequation.com/learn/worksheets/number-bonds-puzzle-cards.html?utm_source=rss</link>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>हिंदी माध्यम के लिए 12 मुफ़्त गणित पहेली कार्ड: 10 और 20 बनाने वाली जोड़ियाँ, खाली खाने, छोटी कहानियाँ और अलग उत्तर-पन्ना। घर या कक्षा में छापकर इस्तेमाल करें।</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://hi.beequation.com/learn/worksheets/number-bonds-puzzle-cards.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>मन में हिसाब तेज़ कैसे करें: आसान तरीके और अभ्यास</title>
+      <link>https://hi.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>मन में जोड़, घटाव और गुणा के लिए संख्याएँ बाँटना, दहाई पूरी करना और उत्तर जाँचना सीखें। बड़ों के लिए छोटे अभ्यास, हल और एक संख्या पहेली।</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://hi.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
