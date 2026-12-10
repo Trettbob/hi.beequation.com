@@ -5,8 +5,28 @@
     <link>https://hi.beequation.com/blog/</link>
     <description>Beequation की ख़बरें, गणित के आइडिया और नई गाइड।</description>
     <language>hi</language>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://hi.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>कक्षा 3 से 5: जोड़ और गुणा के अभ्यास पत्र, उत्तर सहित</title>
+      <link>https://hi.beequation.com/learn/worksheets/class-3-to-5-arithmetic-puzzles.html?utm_source=rss</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>हिंदी माध्यम के लिए जोड़ और गुणा के तीन स्तरों वाले मुफ़्त अभ्यास पत्र। हल की हुई पहेलियाँ, छापने योग्य सवाल और अलग उत्तर; कक्षा 3 से 5 का पूरक अभ्यास।</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://hi.beequation.com/learn/worksheets/class-3-to-5-arithmetic-puzzles.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>दो अंकों का गुणा मन में कैसे करें?</title>
+      <link>https://hi.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>दो अंकों का गुणा मन में करने के लिए संख्या बाँटना और बराबर दूरी का तरीका समझें। हल किए उदाहरण, अभ्यास, उत्तर और जोड़-गुणा की एक पहेली।</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://hi.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
     <item>
       <title>काम जल्दी पूरा हो जाए तो दें ये गणित पहेलियाँ</title>
       <link>https://hi.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
